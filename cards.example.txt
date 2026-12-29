@@ -1,0 +1,5 @@
+# Copy this file to cards.txt, then put one card per line:
+#   a name you'll recognise | the full link from the card
+# cards.txt is ignored by git because the links contain access keys.
+Store-bought story | https://yoto.io/XXXXX?XXXXXXXXXXXX=XXXXXXXXXXXX
+Make Your Own | https://yoto.io/YYYYY?YYYYYYYYYYYY=YYYYYYYYYYYY

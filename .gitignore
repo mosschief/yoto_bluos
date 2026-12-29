@@ -1,0 +1,10 @@
+# Card links contain access keys. Never commit them.
+cards.txt
+card-test-report.md
+
+__pycache__/
+*.pyc
+.venv/
+.env
+secrets.yaml
+.esphome/
